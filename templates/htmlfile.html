@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href={{url_for("static",filename="style.css" )}}>
+    <title>Laptop price predictor</title>
+</head>
+
+<body>
+    <form method="POST">
+        <h1 id="title">Laptop Price Predictor</h1>
+        <br>
+        <div class="form_wrapper">
+
+            <div class="left_col">
+                <div>
+                    <label id="brand" for="inp10">LAPTOP BRAND</label>
+                    <select id="inp10" name="brand_get" required >
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="acer">ACER</option>
+                        <option value="apple">APPLE</option>
+                        <option value="asus">ASUS</option>
+                        <option value="dell">DELL</option>
+                        <option value="hp">HP</option>
+                        <option value="msi">MSI</option>
+                        <option value="razer">RAZER</option>
+                        <option value="toshiba">TOSHIBA</option>
+                        <option value="lenovo">LENOVO</option>
+                        <option value="other brand">OTHER BRAND</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="ram" for="inp2">RAM</label>
+                    <select id="inp2" name="ram_get" required >
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="2">2</option>
+                        <option value="4">4</option>
+                        <option value="8">8</option>
+                        <option value="12">12</option>
+                        <option value="16">16</option>
+                        <option value="24">24</option>
+                        <option value="32">32</option>
+                    </select>
+                </div>
+                <br>
+                <div id="Touch_scr">
+                    <label id="touch_scr" for="inp5">TOUCH SCREEN</label>
+                    <select id="inp5" name="touchscreen_get" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value=1>Yes</option>
+                        <option value=0>No</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="IPS" for="inp6">IPS PANEL</label>
+                    <select id="inp6" name="ips_get" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value=1>Yes</option>
+                        <option value=0>No</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="proc" for="inp7">PROCESSOR</label>
+                    <select id="inp7" name="proc_get" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="intel core i3">Intel core i3</option>
+                        <option value="intel core i5">Intel core i5</option>
+                        <option value="intel core i7">Intel core i7</option>
+                        <option value="amd">AMD</option>
+                        <option value="others">Others</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="gpu" for="inp8">GPU</label>
+                    <select id="inp8" name="gpu_get" required >
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="amd gpu">AMD's GPU</option>
+                        <option value="arm gpu">ARM's GPU</option>
+                        <option value="intel gpu">INTEL's GPU</option>
+                        <option value="nvidia gpu">NVIDIA's GPU</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="ops" for="inp9">OPERATING SYSTEM</label>
+                    <select id="inp9" name="os_get" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="windows">WINDOWS</option>
+                        <option value="mac">MAC</option>
+                        <option value="other os">LINUX/ANDROID/CHROME OS</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="type" for="inp11">TYPE NAME</label>
+                    <select id="inp11" name="type_get" required >
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="gaming">GAMING</option>
+                        <option value="netbook">NETBOOK</option>
+                        <option value="notebook">NOTEBOOK</option>
+                        <option value="ultrabook">ULTRABOOK</option>
+                        <option value="workstation">WORKSTATION</option>
+                        <option value="2in1">2 IN 1 CONVERTIBLE</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label id="memory" for="inp12">MEMORY</label>
+                    <select id="inp12" name="memory_get" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="ssd">SSD</option>
+                        <option value="hdd">HDD</option>
+                        <option value="flash">FLASH STORAGE</option>
+                    </select>
+                    
+                     <select name="m_size" required>
+                        <option value="" disabled selected>Choose Size</option>
+                        <option value="8">8 GB</option>
+                        <option value="16">16 GB</option>
+                        <option value="32">32 GB</option>
+                        <option value="64">64 GB</option>
+                        <option value="128">128 GB</option>
+                        <option value="256">256 GB</option>
+                        <option value="512">512 GB</option>
+                        <option value="1000">1 TB</option>
+                        <option value="1000">2 TB</option>
+                    </select>
+                </div>
+            </div>
+
+            <br>
+            <div class="right_col">
+                <div class="input">
+                    <div id="Inch">
+                        <label id="inch" for="inp1">ENTER SCREEN INCHES</label>
+                         <select id="inp1" name="inch_get" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="10-11">10 - 11 inches</option>
+                            <option value="11-12">11 - 12 inches</option>
+                            <option value="12-13">12 - 13 inches</option>
+                            <option value="13-14">13 - 14 inches</option>
+                            <option value="14-15">14 - 15 inches</option>
+                            <option value="15-16">15 - 16 inches</option>
+                            <option value="16-17">16 - 17 inches</option>
+                            <option value="17-18">17 - 18 inches</option>
+                            <option value="18-19">18 - 19 inches</option>
+                         </select>
+                    </div>
+                    <br>
+
+                    <div id="Weight">
+                        <label id="weight" for="inp3">ENTER WEIGHT </label>
+                         <select id="inp3" name="weight_get" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="0-1">0 - 1 KG</option>
+                            <option value="1-2">1 - 2 KG</option>
+                            <option value="2-3">2 - 3 KG</option>
+                            <option value="3-4">3- 4 KG</option>
+                            <option value="4-5">4 - 5 KG</option>
+                         </select>
+                    </div>
+                    <br>
+                    <div id="Screen_reso">
+                        <label id="screen_reso" for="inp4">ENTER SCREEN RESOLUTION</label>
+                         <select id="inp4" name="screenreso_get" required >
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="2560,1600">2560 x 1600</option>
+                            <option value="1366,768">1366 x 768</option>
+                            <option value="2304,1440">2304 x 1440</option>
+                            <option value="3200,1800">3200 x 1800</option>
+                            <option value="1920,1200">1920 x 1200</option>
+                            <option value="2256,1504">2256 x 1504</option>
+                            <option value="2160,1440">2160 x 1440</option>
+                            <option value="2560,1440">2560 x 1440</option>
+                            <option value="1600,900">1600 x 900</option>
+                            <option value="2736,1824">2736 x 1824</option>
+                            <option value="2400,1600">2400 x 1600</option>
+                            <option value="2880,1800">2880 x 1800</option>
+                            <option value="3840,2160">3840 x 2160</option>
+                            <option value="1440,900">1440 x 900</option>
+                            <option value="1920,1080">1920 x 1080</option>
+                         </select>
+                    </div>
+                    <br>
+                    <div class="btn">
+                     
+                        <button id='submit' type="submit">PREDICT PRICE</button>
+                        <h1 style="color:black">PRICE EXPECTED: ₹{{word}}</h1>
+                        <br>
+                    </div>
+                </div>
+            </div>
+            <br>
+        </div>
+    </form>
+</body>
+
+</html>
